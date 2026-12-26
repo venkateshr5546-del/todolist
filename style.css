@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 500px;
+    background: #182136;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px #0008;
+}
+
+h1 {
+    text-align: center;
+    color: #a18aff;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8993aa;
+    margin: 10px 0 30px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #35405a;
+    background: #101729;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    background: #806aff;
+    color: white;
+    border: none;
+    padding: 12px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6551e8;
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #222e46;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.task-text {
+    overflow-wrap: anywhere;
+    transition: 0.3s ease;
+}
+
+/* COMPLETED TASK STRIKE EFFECT */
+
+li.completed .task-text {
+    text-decoration: line-through;
+    text-decoration-color: #a18aff;
+    text-decoration-thickness: 2px;
+    color: #8993aa;
+    opacity: 0.6;
+}
+
+.task-check {
+    width: 18px;
+    height: 18px;
+    accent-color: #927dff;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete-btn {
+    background: #e74c5c;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
+
+@media(max-width: 550px) {
+    .container {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .input-area {
+        flex-wrap: wrap;
+    }
+}
