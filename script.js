@@ -79,7 +79,7 @@ function displayTasks() {
     });
 }
 
-document.getElementById("taskInput").addEven''tListener(
+document.getElementById("taskInput").addEventListener(
     "keypress", function(event) {
         if (event.key === "Enter") {
             addTask();
